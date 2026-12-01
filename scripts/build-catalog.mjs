@@ -153,7 +153,8 @@ const CLASS = {
   'rnd-data': ['research', ['training-and-datasets']],
   'sense-si': ['research', ['image-and-media-pipelines']],
   'blindpanel': ['research', ['image-and-media-pipelines']],
-  'schumann-surface': ['research', []],
+  // retired 2026-12: schumann-surface (archived 2026-11-13)
+  // 'schumann-surface': ['research', []],
   'aspire-si': ['training-and-datasets', ['research']],
   'aspire-si-gates': ['training-and-datasets', []],
   'reasoning-dataset-lab': ['training-and-datasets', ['research']],
@@ -176,6 +177,9 @@ const CLASS = {
   'visual-design-bible': ['games-and-game-tooling', ['image-and-media-pipelines']],
   'portlight-bounty': ['games-and-game-tooling', []],
   'lokey-typer': ['games-and-game-tooling', []],
+  // Added 2026-12-01 (repositories made public since the 2026-11-07 catalog).
+  'colab-runner': ['training-and-datasets', []],
+  'merchant-league': ['games-and-game-tooling', ['ledger-and-verification']],
 };
 
 // Dual-use calls that were contested and are now settled. Ratified 2026-09-17.

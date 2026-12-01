@@ -9,11 +9,11 @@ separate audience.
 
 | | |
 |---|---|
-| Public repositories | 114 unarchived, 4 archived |
-| Classified in this spec | 112 (excludes the `.github` configuration repo and one upstream fork) |
-| Shipped / in development / archive | 72 / 40 / 0 |
+| Public repositories | 116 unarchived, 5 archived |
+| Classified in this spec | 113 (excludes the `.github` configuration repo and two upstream forks) |
+| Shipped / in development / archive | 74 / 39 / 0 |
 | With a verified install command | 66 |
-| License | MIT for the code in all 112; `rnd-data`'s data is CC BY 4.0 and `portlight-bounty` adds a licence for its art |
+| License | MIT for the code in all 113; `rnd-data`'s data is CC BY 4.0 and `portlight-bounty` adds a licence for its art |
 
 ---
 
@@ -58,13 +58,13 @@ public; the other seven are the taxonomy already published on the organization p
 
 | Area | Count | What lives here |
 |---|---|---|
-| [Research](#research) | 5 | The research bench, its data and receipts, and the instruments and studies that measure models, media and the world |
+| [Research](#research) | 4 | The research bench, its data and receipts, and the instruments and studies that measure models, media and the world |
 | [MCP servers](#mcp-servers) | 9 | Servers and gateways that speak the Model Context Protocol, and the tooling that tests them |
-| [Training and datasets](#training-and-datasets) | 21 | The local-model lifecycle: datasets, fine-tuning, training-step proof, device routing, rented GPUs, local-model apps |
+| [Training and datasets](#training-and-datasets) | 22 | The local-model lifecycle: datasets, fine-tuning, training-step proof, device routing, rented GPUs, local-model apps |
 | [Image and media pipelines](#image-and-media-pipelines) | 19 | Programmatic generation and verification of images, 3D, video and audio |
 | [Agent infrastructure](#agent-infrastructure) | 17 | What a coding agent runs on: orchestration, context routing, knowledge, verification, health |
 | [Developer tooling](#developer-tooling) | 14 | Release gates, registries, site scaffolding, and the machinery of shipping |
-| [Games and game tooling](#games-and-game-tooling) | 21 | Shipped games and the authoring tools that produce them |
+| [Games and game tooling](#games-and-game-tooling) | 22 | Shipped games and the authoring tools that produce them |
 | [Ledger and verification](#ledger-and-verification) | 6 | Attestation, receipts, and on-ledger proof for releases and financial truth |
 
 **Sister organization.** Testing methodology lives in [dogfood-lab](https://github.com/dogfood-lab), a separate
@@ -77,7 +77,7 @@ an area of this organization, and its repositories are not in `catalog.yaml`.
 agents is agent infrastructure even though it also emits a training dataset. A repository whose output is an
 MCP server is an MCP server even if the subject matter is music.
 
-Repositories with a genuine second use carry an `also` field in `catalog.yaml`. Thirty-eight do. That field is
+Repositories with a genuine second use carry an `also` field in `catalog.yaml`. Thirty-nine do. That field is
 for real dual use, not for hedging.
 
 Four of those calls were contested before being settled, and each carries a `classification_note` recording
@@ -90,9 +90,9 @@ look for it.
 
 #### Research
 
-`blindpanel` · `rnd` · `rnd-data` · `schumann-surface` · `sense-si`
+`blindpanel` · `rnd` · `rnd-data` · `sense-si`
 
-`rnd` is the bench and its newsletter; `rnd-data` holds every run's receipts and outputs, each public file pinned
+`rnd` is the bench and its published research notes; `rnd-data` holds every run's receipts and outputs, each public file pinned
 by SHA-256. Verified topics graduate to readouts, listed under Agent infrastructure because agents query it.
 
 #### MCP servers
@@ -102,14 +102,14 @@ by SHA-256. Verified topics graduate to readouts, listed under Agent infrastruct
 
 #### Training and datasets
 
-`aspire-si` · `aspire-si-gates` · `backprop-trace` · `backpropagate` · `bytefit` · `dataset-desk` ·
-`engine-room` · `gpu-container` · `incontrol` · `interlock` · `offrig` · `portlight-ships` ·
+`aspire-si` · `aspire-si-gates` · `backprop-trace` · `backpropagate` · `bytefit` · `colab-runner` ·
+`dataset-desk` · `engine-room` · `gpu-container` · `incontrol` · `interlock` · `offrig` · `portlight-ships` ·
 `reasoning-dataset-lab` · `repo-dataset` · `role-set` · `runforge` · `runforge-vscode` · `scalarscope` ·
 `style-dataset-lab` · `understanding-dataset-lab` · `watchdog`
 
 This area covers the whole local-model lifecycle, not only training: `bytefit`, `gpu-container`, `engine-room`,
-`interlock`, `offrig` and `watchdog` are how a model gets planned, placed, routed, guarded and served on a real
-rig or a rented one. The dataset labs make every answer key in code before a model words an item.
+`interlock`, `offrig`, `colab-runner` and `watchdog` are how a model gets planned, placed, routed, guarded and
+served on a real rig or a rented one. The dataset labs make every answer key in code before a model words an item.
 
 #### Image and media pipelines
 
@@ -133,9 +133,9 @@ rig or a rented one. The dataset labs make every answer key in code before a mod
 #### Games and game tooling
 
 `ai-playtest` · `ai-rpg-engine` · `ai-rpg-stage` · `claude-rpg` · `escape-the-valley` · `glyphstudio` ·
-`lokey-typer` · `mcp-arcade-cabinets` · `motif` · `portlight` · `portlight-bounty` · `roll` · `saints-mile` ·
-`si-rpg-engine` · `sovereign` · `sovereignty` · `star-freight` · `star-freight-client` · `storyboard-os` ·
-`visual-design-bible` · `world-forge`
+`lokey-typer` · `mcp-arcade-cabinets` · `merchant-league` · `motif` · `portlight` · `portlight-bounty` · `roll` ·
+`saints-mile` · `si-rpg-engine` · `sovereign` · `sovereignty` · `star-freight` · `star-freight-client` ·
+`storyboard-os` · `visual-design-bible` · `world-forge`
 
 #### Ledger and verification
 
@@ -167,7 +167,7 @@ the one field most likely to mislead, so it is verified rather than inferred: np
 `@mcptoolshop` scope or the maintainer account, PyPI ownership by the publishing author identity. Several
 repository names collide with unrelated packages published by other people — `motif`, `roll`, `shipcheck`,
 `sovereign`, `synthesis` and others — and those entries carry `install: null` even though a package of that
-name exists. Forty-six repositories are source-only: clone and run, no install command.
+name exists. Forty-seven repositories are source-only: clone and run, no install command.
 
 Six packages are published under a name that differs from their repository, which is why the field is
 explicit rather than derived from the repository name.
@@ -199,7 +199,7 @@ rather than substituted for lesser tools that happen to be on a registry.
   errors with exit codes, current documentation and changelog, clean packaging.
 - **Lanes are stated.** Every repository README declares Shipped, In development, or Archive.
 - **Semantic versioning.** Releases are tagged on GitHub and published to npm or PyPI from CI.
-- **MIT, without exception.** All 83 classified repositories.
+- **MIT for the code, in every classified repository.** The one data repository, `rnd-data`, publishes its data under CC BY 4.0.
 - **Eight languages.** Most repositories ship READMEs in English, Japanese, Chinese, Spanish, French, Hindi,
   Italian and Brazilian Portuguese, translated locally with
   [polyglot-mcp](https://github.com/mcp-tool-shop-org/polyglot-mcp).

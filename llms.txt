@@ -7,7 +7,7 @@ Website and tool catalog: https://mcptoolshop.com
 npm scope: https://www.npmjs.com/search?q=%40mcptoolshop (packages are published as `@mcptoolshop/<name>`)
 Ecosystem specification (all public repositories, classified): https://github.com/mcp-tool-shop-org/.github/blob/main/docs/ECOSYSTEM.md
 Machine-readable catalog (YAML, one entry per public repository): https://github.com/mcp-tool-shop-org/.github/blob/main/docs/catalog.yaml
-Research newsletter (The Bench, one issue each weekday): https://mcp-tool-shop-org.github.io/rnd/
+Research notes (The Bench: research briefs and The watch): https://mcp-tool-shop-org.github.io/rnd/
 Hugging Face (public datasets, models and Spaces): https://huggingface.co/mcp-tool-shop
 Support policy: https://github.com/mcp-tool-shop-org/.github/blob/main/SUPPORT.md
 Security policy: https://github.com/mcp-tool-shop-org/.github/blob/main/SECURITY.md
@@ -18,11 +18,11 @@ MCP Tool Shop is an independent software studio. It builds the tools it uses to 
 
 ## Areas of work
 
-The repositories listed per area below are starting points, not the full set. All 112 public
+The repositories listed per area below are starting points, not the full set. All 113 public
 repositories are classified in docs/ECOSYSTEM.md and docs/catalog.yaml, linked above.
 
 ### Research
-- rnd: the research bench: sourced entries, rig experiments with receipts, and The Bench newsletter. https://github.com/mcp-tool-shop-org/rnd
+- rnd: the research bench: sourced entries, rig experiments with receipts, and The Bench, its published research notes. https://github.com/mcp-tool-shop-org/rnd
 - rnd-data: the raw data behind the research, every public file pinned by SHA-256 (data CC BY 4.0). https://github.com/mcp-tool-shop-org/rnd-data
 - sense-si: Python instruments for seeing and hearing that answer questions over their records. https://github.com/mcp-tool-shop-org/sense-si
 - blindpanel: blind, counterbalanced human-rating viewer for generated media. https://github.com/mcp-tool-shop-org/blindpanel
@@ -72,6 +72,7 @@ repositories are classified in docs/ECOSYSTEM.md and docs/catalog.yaml, linked a
 - motif: adaptive soundtrack studio for interactive game music. https://github.com/mcp-tool-shop-org/motif
 - saints-mile: a frontier JRPG for the terminal. https://github.com/mcp-tool-shop-org/saints-mile
 - roll: RPG dice engine with probability analysis and loot tables. https://github.com/mcp-tool-shop-org/roll
+- merchant-league: a slow-turn trading and politics game for four to six seats, people or AI players, on the XRP Ledger Testnet (prototype, source-only). https://github.com/mcp-tool-shop-org/merchant-league
 
 ### Ledger and verification
 - attestia: financial truth infrastructure for decentralized systems. https://github.com/mcp-tool-shop-org/attestia
@@ -90,7 +91,7 @@ Testing methods for AI-assisted software live in a second organization owned by 
 - Semantic versioning; releases are tagged on GitHub and published to npm or PyPI from CI.
 - CI on ubuntu-latest, path-filtered, with concurrency groups; no telemetry in any tool.
 - Most repositories ship READMEs in English, Japanese, Chinese, Spanish, French, Hindi, Italian, and Brazilian Portuguese.
-- Each repository states its lane: Shipped (tagged releases, CI, install command), In development (active, pre-1.0), or Archive (kept in the prototypes repository).
+- Each repository states its lane: Shipped (tagged releases, CI, install command), In development (active, pre-1.0), or Archive (retired work, no longer maintained or published).
 
 ## Technology
 
@@ -100,4 +101,4 @@ Python, TypeScript, Rust, C#, GDScript (Godot 4), Astro. Runtimes and protocols:
 
 MCP servers from this organization can be added to any MCP client configuration. tool-compass indexes the others and lets an agent discover tools by describing the task. Each repository has its own README, and most also carry an llms.txt.
 
-Last updated: 2026-09-17
+Last updated: 2026-12-01
