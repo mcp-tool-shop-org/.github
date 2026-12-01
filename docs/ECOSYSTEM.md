@@ -92,8 +92,9 @@ look for it.
 
 `blindpanel` · `rnd` · `rnd-data` · `sense-si`
 
-`rnd` is the bench and its published research notes; `rnd-data` holds every run's receipts and outputs, each public file pinned
-by SHA-256. Verified topics graduate to readouts, listed under Agent infrastructure because agents query it.
+`rnd` is the bench and its published research notes; `rnd-data` holds every run's receipts and outputs, each
+public file pinned by SHA-256. Verified topics graduate to readouts, listed under Agent infrastructure because
+agents query it.
 
 #### MCP servers
 
@@ -199,7 +200,8 @@ rather than substituted for lesser tools that happen to be on a registry.
   errors with exit codes, current documentation and changelog, clean packaging.
 - **Lanes are stated.** Every repository README declares Shipped, In development, or Archive.
 - **Semantic versioning.** Releases are tagged on GitHub and published to npm or PyPI from CI.
-- **MIT for the code, in every classified repository.** The one data repository, `rnd-data`, publishes its data under CC BY 4.0.
+- **MIT for the code, in every classified repository.** The one data repository, `rnd-data`, publishes its
+  data under CC BY 4.0.
 - **Eight languages.** Most repositories ship READMEs in English, Japanese, Chinese, Spanish, French, Hindi,
   Italian and Brazilian Portuguese, translated locally with
   [polyglot-mcp](https://github.com/mcp-tool-shop-org/polyglot-mcp).
