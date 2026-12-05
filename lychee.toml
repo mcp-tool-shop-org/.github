@@ -1,9 +1,18 @@
-# Local usage:
+﻿# Local usage:
 #   lychee --config lychee.toml **/*.md
 
 accept = [200, 429]
 timeout = 20
-max_concurrency = 8
+max_concurrency = 4
+max_retries = 3
+retry_wait_time = 2
+
+# Verify self-links in profile/README.md against raw.githubusercontent.com so
+# GitHub's blob web tier does not return transient 503s while keeping absolute
+# org-profile URLs valid on https://github.com/mcp-tool-shop-org.
+remap = [
+  "^https://github\\.com/mcp-tool-shop-org/\\.github/blob/main/(.*)$ https://raw.githubusercontent.com/mcp-tool-shop-org/.github/main/$1",
+]
 
 # Exclude domains with known SSL/DNS issues
 exclude = [

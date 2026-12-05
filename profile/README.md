@@ -93,7 +93,7 @@ npx @mcptoolshop/shipcheck audit
 | **Games and game tooling** | [ai-rpg-engine](https://github.com/mcp-tool-shop-org/ai-rpg-engine) · [world-forge](https://github.com/mcp-tool-shop-org/world-forge) · [motif](https://github.com/mcp-tool-shop-org/motif) · [saints-mile](https://github.com/mcp-tool-shop-org/saints-mile) · [roll](https://github.com/mcp-tool-shop-org/roll) · [merchant-league](https://github.com/mcp-tool-shop-org/merchant-league) | Deterministic RPG simulation, 2D/2.5D world authoring, adaptive soundtracks, a frontier JRPG, dice and probability engine, a trading and politics game for people and AI players on the XRP Ledger Testnet |
 | **Ledger and verification** | [attestia](https://github.com/mcp-tool-shop-org/attestia) · [xrpl-lab](https://github.com/mcp-tool-shop-org/xrpl-lab) · [xrpl-camp](https://github.com/mcp-tool-shop-org/xrpl-camp) · [repomesh](https://github.com/mcp-tool-shop-org/repomesh) | Financial truth infrastructure, XRPL training, release verification for repo networks |
 
-<p align="center">The table above is a selection. Every public repository is classified by area, lane and install path in the <a href="../docs/ECOSYSTEM.md">Ecosystem Specification</a>, with a machine-readable <a href="../docs/catalog.yaml">catalog.yaml</a>.</p>
+<p align="center">The table above is a selection. Every public repository is classified by area, lane and install path in the <a href="https://github.com/mcp-tool-shop-org/.github/blob/main/docs/ECOSYSTEM.md">Ecosystem Specification</a>, with a machine-readable <a href="https://github.com/mcp-tool-shop-org/.github/blob/main/docs/catalog.yaml">catalog.yaml</a>.</p>
 
 <p align="center">The full catalog, with install commands and release history, is at <a href="https://mcptoolshop.com/tools/">mcptoolshop.com/tools</a>.</p>
 
@@ -144,9 +144,9 @@ npx @mcptoolshop/shipcheck audit
 
 <p align="center">
 <b>Questions and ideas:</b> <a href="https://github.com/orgs/mcp-tool-shop-org/discussions">GitHub Discussions</a><br>
-<b>Bugs and feature requests:</b> open an issue on the relevant repository. See <a href="../SUPPORT.md">SUPPORT.md</a> for what to include.<br>
-<b>Security:</b> use private vulnerability reporting on the affected repository. Do not open a public issue. See <a href="../SECURITY.md">SECURITY.md</a>.<br>
-<b>Contributing:</b> <a href="../CONTRIBUTING.md">CONTRIBUTING.md</a> and the <a href="../CODE_OF_CONDUCT.md">Code of Conduct</a>.
+<b>Bugs and feature requests:</b> open an issue on the relevant repository. See <a href="https://github.com/mcp-tool-shop-org/.github/blob/main/SUPPORT.md">SUPPORT.md</a> for what to include.<br>
+<b>Security:</b> use private vulnerability reporting on the affected repository. Do not open a public issue. See <a href="https://github.com/mcp-tool-shop-org/.github/blob/main/SECURITY.md">SECURITY.md</a>.<br>
+<b>Contributing:</b> <a href="https://github.com/mcp-tool-shop-org/.github/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> and the <a href="https://github.com/mcp-tool-shop-org/.github/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a>.
 </p>
 
 ---
@@ -154,7 +154,7 @@ npx @mcptoolshop/shipcheck audit
 <p align="center">
   <a href="https://mcptoolshop.com">mcptoolshop.com</a> · 
   <a href="https://github.com/orgs/mcp-tool-shop-org/repositories">All repositories</a> · 
-  <a href="../LICENSE">MIT License</a>
+  <a href="https://github.com/mcp-tool-shop-org/.github/blob/main/LICENSE">MIT License</a>
 </p>
 
 </div>
