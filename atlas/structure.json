@@ -80,11 +80,11 @@
           "path": ".github/release.yml"
         },
         {
-          "hash": "60d48220dcf84fa313eaf49c08c15c2cee81b231a2e3426e5066c2b883b6434e",
+          "hash": "f2d18d2347746e5104ef3de8260041b9e83809e6c6f8e251724b1fb4a0556dd5",
           "path": ".github/workflows/docs-quality.yml"
         },
         {
-          "hash": "cf4d053b8e022a62ca9d8845b5b3d6debdc6280b7e470f96090765e31663325c",
+          "hash": "22c1f9b9ed760124ea140d17c718efeaa660fb1ee85c2e89ab0899d6606d72a0",
           "path": ".github/workflows/org-guard.yml"
         },
         {
@@ -269,7 +269,7 @@
           "path": "docs/BRANCH_POLICY.md"
         },
         {
-          "hash": "1ba63311f3e543503741366815e4f1d00fa4e637dec12230d8c7b706670347bc",
+          "hash": "2ba655c4b31545c01a8abb042bc2a4f53b10137ee4c50eaac8ba7a69e5fbde16",
           "path": "docs/ECOSYSTEM.md"
         },
         {
@@ -293,7 +293,7 @@
           "path": "docs/VERSIONING.md"
         },
         {
-          "hash": "c839f38da04e4ae907c2c33f217c155b6e1b90f65ec1307d6db9ea2131993b56",
+          "hash": "5e8b7f1ff47ebbf29ea5404aef78afcedf1aee8431b80a9aa7bb6835a720ce80",
           "path": "docs/catalog.yaml"
         },
         {
@@ -320,7 +320,7 @@
       "externals": 0,
       "files": [
         {
-          "hash": "3f55f8d0982799fac15536afafdbe9b513d60e65ac308d34cda1112928b963a5",
+          "hash": "1ee1bce49c708a7b2fbccac92bdd09dca77ec002ffc509de86a7f685b1241df1",
           "path": "profile/README.md"
         }
       ],
@@ -415,11 +415,11 @@
           "path": "SUPPORT.md"
         },
         {
-          "hash": "55eeace1b8223c66d6dc29f3653eff233e36a53380e881cd670ecb20779fe0af",
+          "hash": "24dea7dd2f025ac845a89eed6a88195149722f652dd7b904745fa82723d0d076",
           "path": "llms.txt"
         },
         {
-          "hash": "359f2cc0531de48213fe46bad988f6ba6921faf9985470d959ec77df1feb92dc",
+          "hash": "83ba30650946113b096a1bdba81aa69ae224c5a06f0659be5811b4fe7fab7279",
           "path": "lychee.toml"
         },
         {
@@ -450,20 +450,20 @@
             {
               "in": "getJSON",
               "kind": "catch",
-              "line": 219
+              "line": 254
             },
             {
               "in": "getText",
               "kind": "catch",
-              "line": 222
+              "line": 257
             },
             {
               "in": "main",
               "kind": "catch",
-              "line": 289
+              "line": 324
             }
           ],
-          "hash": "77e999add56ad232fe113d842e817e5e5e4ced2dc1990b00d18e6b4f09f236f3",
+          "hash": "596347b0f403881e4025e8505d6f6f0a3f39239ad6cfdc5899e2ec1752e59bcd",
           "path": "scripts/build-catalog.mjs"
         },
         {
@@ -494,18 +494,140 @@
       "files": [
         {
           "hash": "63a651d37fdb31fa5ce9b9f91c8f328bbfff137876113e2b89421ac0ebfd8fa8",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 2,
+              "names": [
+                {
+                  "name": "defineConfig"
+                }
+              ],
+              "purl": "pkg:npm/astro",
+              "specifier": "astro/config",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 4,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40tailwindcss/vite",
+              "specifier": "@tailwindcss/vite",
+              "typeOnly": false
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40tailwindcss/vite"
+            },
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/astro"
+            }
+          ],
           "path": "site/astro.config.mjs"
         },
         {
-          "hash": "72f8ea66f02f52e5241749165da7a8e2c9f8798d0c064478ab76c456bf6dd0fb",
+          "hash": "11b2321db39b7758eeaf441ca538238a7f47285371fdd96a15de721618279a79",
           "path": "site/package-lock.json"
         },
         {
-          "hash": "f83cfeca1ef10e5afd543f27c3fa059443103f6e576bb947a13ba304fadba457",
+          "hash": "348c94276bdde7e544b1f4b3ec394d1e1c3c606b1348cb7eda9b38fd416fba06",
           "path": "site/package.json"
         },
         {
           "hash": "391533713539035d3c92282579d43de0f137067867fdb502d7eaea3c74601d2a",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 3,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme/components/BaseLayout.astro",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 4,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme/components/Hero.astro",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 5,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme/components/Section.astro",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 6,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme/components/FeatureGrid.astro",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 7,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme/components/DataTable.astro",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 8,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme/components/CodeCardGrid.astro",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 9,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme/components/ApiList.astro",
+              "typeOnly": false
+            }
+          ],
           "importOrder": [
             "site/src/styles/global.css",
             "site/src/site-config.ts"
@@ -514,10 +636,37 @@
             "site/src/site-config.ts",
             "site/src/styles/global.css"
           ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40mcptoolshop/site-theme"
+            }
+          ],
           "path": "site/src/pages/index.astro"
         },
         {
           "hash": "f36420c67838f4234425846d7cfa8c59ecd2e0a18a1d197a77d3b465496cf288",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 1,
+              "names": [
+                {
+                  "name": "SiteConfig",
+                  "type": true
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme",
+              "typeOnly": true
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40mcptoolshop/site-theme"
+            }
+          ],
           "path": "site/src/site-config.ts"
         },
         {
@@ -715,7 +864,9 @@
           "event": "pull_request",
           "paths": [
             "**/*.md",
+            ".github/workflows/docs-quality.yml",
             "docs/catalog.yaml",
+            "lychee.toml",
             "scripts/**"
           ]
         },
@@ -726,7 +877,9 @@
           "event": "push",
           "paths": [
             "**/*.md",
+            ".github/workflows/docs-quality.yml",
             "docs/catalog.yaml",
+            "lychee.toml",
             "scripts/**"
           ]
         },
@@ -1133,9 +1286,9 @@
     }
   ],
   "edges": [],
-  "engine": "1.24.0",
+  "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "23aae746b5cb26ae0d2f37d8c5d254356178798d",
+    "commit": "82efc6ff900522c07286c1b3f9833f32217d2284",
     "tracked": 82
   },
   "landings": [
@@ -1590,7 +1743,61 @@
       ]
     }
   ],
+  "manifests": [
+    {
+      "name": "site",
+      "path": "site/package.json",
+      "private": true,
+      "role": "installed",
+      "roleFrom": "door Deploy site to GitHub Pages, job build, step Install site dependencies: npm ci in site",
+      "version": "0.0.1"
+    }
+  ],
   "overlaps": [],
+  "packageDependencies": [
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "@mcptoolshop/site-theme",
+      "purl": "pkg:npm/%40mcptoolshop/site-theme",
+      "range": "^2.2.0",
+      "version": "2.2.0",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "@tailwindcss/vite",
+      "purl": "pkg:npm/%40tailwindcss/vite",
+      "range": "^4.2.0",
+      "version": "4.3.3",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "astro",
+      "purl": "pkg:npm/astro",
+      "range": "^7.4.7",
+      "version": "7.4.14",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "tailwindcss",
+      "purl": "pkg:npm/tailwindcss",
+      "range": "^4.2.0",
+      "version": "4.3.3",
+      "versionFrom": "site/package-lock.json"
+    }
+  ],
+  "packageFacts": 1,
+  "packagesPublished": [],
   "submodules": [],
   "symlinks": [],
   "testFiles": 0,

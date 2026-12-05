@@ -3,9 +3,9 @@ name: Docs Quality
 on:
   push:
     branches: [ main ]
-    paths: [ '**/*.md', 'docs/catalog.yaml', 'scripts/**' ]
+    paths: [ '**/*.md', 'docs/catalog.yaml', 'scripts/**', 'lychee.toml', '.github/workflows/docs-quality.yml' ]
   pull_request:
-    paths: [ '**/*.md', 'docs/catalog.yaml', 'scripts/**' ]
+    paths: [ '**/*.md', 'docs/catalog.yaml', 'scripts/**', 'lychee.toml', '.github/workflows/docs-quality.yml' ]
   workflow_dispatch:
 
 concurrency:
@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v6
       - name: Markdown lint
-        uses: davidanson/markdownlint-cli2-action@21c1be1b93ad9ed58fa840aacc3f279cde2a72ff # v24.2.0
+        uses: davidanson/markdownlint-cli2-action@3ce8f712b5d8f31acd8e201be6d97e3d2bb23eb7 # v25.1.0
         with:
           globs: |
             **/*.md

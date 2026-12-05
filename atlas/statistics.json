@@ -113,7 +113,7 @@
       "confidence": "low",
       "highWater": null,
       "name": "scripts",
-      "qualifyingSourceCommits": 4,
+      "qualifyingSourceCommits": 6,
       "rebaseline": null
     },
     {
@@ -152,13 +152,13 @@
         "path": ".github/dependabot.yml"
       },
       {
-        "commits": 4,
-        "lines": 25,
+        "commits": 5,
+        "lines": 27,
         "path": ".github/workflows/docs-quality.yml"
       },
       {
-        "commits": 12,
-        "lines": 80,
+        "commits": 13,
+        "lines": 82,
         "path": ".github/workflows/org-guard.yml"
       },
       {
@@ -242,8 +242,8 @@
         "path": "assets/mark.svg"
       },
       {
-        "commits": 7,
-        "lines": 239,
+        "commits": 10,
+        "lines": 257,
         "path": "atlas/README.md"
       },
       {
@@ -252,48 +252,48 @@
         "path": "atlas/boundaries.yaml"
       },
       {
-        "commits": 7,
-        "lines": 735,
+        "commits": 10,
+        "lines": 779,
         "path": "atlas/page.json"
       },
       {
-        "commits": 7,
-        "lines": 1136,
+        "commits": 10,
+        "lines": 1344,
         "path": "atlas/statistics.json"
       },
       {
-        "commits": 7,
-        "lines": 3402,
+        "commits": 10,
+        "lines": 3432,
         "path": "atlas/structure.json"
       },
       {
-        "commits": 7,
-        "lines": 394,
+        "commits": 9,
+        "lines": 530,
         "path": "docs/ECOSYSTEM.md"
       },
       {
-        "commits": 7,
-        "lines": 1718,
+        "commits": 9,
+        "lines": 2478,
         "path": "docs/catalog.yaml"
       },
       {
-        "commits": 3,
-        "lines": 240,
+        "commits": 5,
+        "lines": 270,
         "path": "llms.txt"
       },
       {
-        "commits": 2,
-        "lines": 3,
+        "commits": 3,
+        "lines": 16,
         "path": "lychee.toml"
       },
       {
-        "commits": 18,
-        "lines": 327,
+        "commits": 20,
+        "lines": 360,
         "path": "profile/README.md"
       },
       {
-        "commits": 7,
-        "lines": 446,
+        "commits": 9,
+        "lines": 487,
         "path": "scripts/build-catalog.mjs"
       },
       {
@@ -302,8 +302,8 @@
         "path": "scripts/check-catalog.mjs"
       },
       {
-        "commits": 4,
-        "lines": 12042,
+        "commits": 6,
+        "lines": 12549,
         "path": "site/package-lock.json"
       },
       {
@@ -322,11 +322,83 @@
     "level": "low",
     "reason": "fewer than 25 source files reach 10 revisions in the window"
   },
-  "generatedAt": "2026-10-15T02:50:33.945Z",
+  "generatedAt": "2026-12-05T22:39:06.005Z",
   "generatedFrom": {
-    "commit": "23aae746b5cb26ae0d2f37d8c5d254356178798d"
+    "commit": "82efc6ff900522c07286c1b3f9833f32217d2284"
   },
-  "pairs": [],
+  "packageImports": {
+    "filesWithLeftOutImports": 0,
+    "importSitesNotPackageNames": 0,
+    "importSitesPackageInternal": 0,
+    "importSitesResolvedInRepository": 0,
+    "namesLeftOut": {},
+    "namesLeftOutOmitted": 0
+  },
+  "pairs": [
+    {
+      "a": "atlas/README.md",
+      "b": "atlas/page.json",
+      "either": 7,
+      "shared": 7,
+      "strength": 1
+    },
+    {
+      "a": "atlas/README.md",
+      "b": "atlas/statistics.json",
+      "either": 7,
+      "shared": 7,
+      "strength": 1
+    },
+    {
+      "a": "atlas/README.md",
+      "b": "atlas/structure.json",
+      "either": 7,
+      "shared": 7,
+      "strength": 1
+    },
+    {
+      "a": "atlas/page.json",
+      "b": "atlas/statistics.json",
+      "either": 7,
+      "shared": 7,
+      "strength": 1
+    },
+    {
+      "a": "atlas/page.json",
+      "b": "atlas/structure.json",
+      "either": 7,
+      "shared": 7,
+      "strength": 1
+    },
+    {
+      "a": "atlas/statistics.json",
+      "b": "atlas/structure.json",
+      "either": 7,
+      "shared": 7,
+      "strength": 1
+    },
+    {
+      "a": "docs/ECOSYSTEM.md",
+      "b": "docs/catalog.yaml",
+      "either": 6,
+      "shared": 6,
+      "strength": 1
+    },
+    {
+      "a": "docs/ECOSYSTEM.md",
+      "b": "scripts/build-catalog.mjs",
+      "either": 7,
+      "shared": 5,
+      "strength": 0.714286
+    },
+    {
+      "a": "docs/catalog.yaml",
+      "b": "scripts/build-catalog.mjs",
+      "either": 7,
+      "shared": 5,
+      "strength": 0.714286
+    }
+  ],
   "parameters": {
     "appliedChangesetLimit": 21.75,
     "changeset": 50,
@@ -337,16 +409,16 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "revision-depth",
-    "headDate": "2026-10-14T18:33:01-07:00",
+    "headDate": "2026-12-05T12:47:38-05:00",
     "inScopeFiles": 87,
     "pinnedStart": null,
     "priorFloor": "fallen",
-    "qualifyingCommits": 33,
+    "qualifyingCommits": 41,
     "qualifyingMinimum": 30,
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-04-18T01:33:01.000Z",
+    "since": "2026-06-08T17:47:38.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",
