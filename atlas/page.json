@@ -11,30 +11,46 @@
   "changes": {
     "fileCounts": {
       "added": 0,
-      "changed": 2,
+      "assigned": 0,
+      "changed": 9,
       "moved": 0,
-      "parts": 2,
-      "removed": 0
+      "parts": 6,
+      "removed": 0,
+      "unassigned": 0
     },
     "items": [
       {
+        "kind": "door",
+        "sentence": "Docs Quality's pull request trigger now also names `.github/workflows/docs-quality.yml` and `lychee.toml`.",
+        "subjects": [
+          ".github/workflows/docs-quality.yml"
+        ]
+      },
+      {
+        "kind": "door",
+        "sentence": "Docs Quality's push trigger now also names `.github/workflows/docs-quality.yml` and `lychee.toml`.",
+        "subjects": [
+          ".github/workflows/docs-quality.yml"
+        ]
+      },
+      {
         "kind": "counts",
-        "sentence": "Nothing structural changed since 2026-11-07; 2 files changed content.",
+        "sentence": "9 files changed content, across 6 parts.",
         "subjects": []
       }
     ],
     "since": {
-      "commit": "4cefdba7225305e3ff5c27db0a522d926461b651",
-      "generatedAt": "2026-11-07T19:52:35.057Z"
+      "commit": "05835d73b05f0618dfb774b0c1eaa675a8b1469f",
+      "generatedAt": "2026-11-11T22:01:34.342Z"
     },
-    "unchanged": true
+    "unchanged": false
   },
   "changesTogether": [],
   "changesTogetherNote": [
     "Window: 180 days; a pair counts from 3 shared commits, since 0 source files reach 10 revisions; the floor rises to 10 when 25 do."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "05835d73b05f0618dfb774b0c1eaa675a8b1469f",
+  "commit": "82efc6ff900522c07286c1b3f9833f32217d2284",
   "defaultBranch": "main",
   "derived": "This is the organization's profile page and the community-health files its repositories inherit. 8 parts, in JavaScript (4 files), Astro (1 file), CSS (1 file), Python (1 file), TypeScript (1 file) and shell (1 file). Work enters through 4 doors; the busiest is Org Drift Guard, which reaches 3 parts. It deploys a site to GitHub Pages. Other repositories use the Delta dependency audit action.",
   "doors": [
@@ -117,8 +133,8 @@
       ],
       "stages": [],
       "triggers": [
-        "on a pull request touching 3 paths",
-        "on a push to main touching 3 paths",
+        "on a pull request touching 5 paths",
+        "on a push to main touching 5 paths",
         "or by hand"
       ]
     },
@@ -187,7 +203,7 @@
   "duplicatesLead": null,
   "duplicatesNote": [],
   "edges": [],
-  "engine": "1.26.0",
+  "engine": "1.28.0",
   "generated": [
     {
       "place": "docs/catalog.yaml",
@@ -196,7 +212,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-11T22:01:34.342Z",
+  "generatedAt": "2026-12-05T22:39:06.005Z",
   "limits": [
     "12 writes go to places this repository does not track, so they are not listed as generated.",
     "1 write goes to a temporary directory, not to this repository.",
