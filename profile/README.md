@@ -12,7 +12,7 @@
   <a href="https://mcp-tool-shop-org.github.io/rnd/"><img src="https://img.shields.io/badge/Research%20notes-The%20Bench-f59e0b?style=flat-square" alt="The Bench, the studio's research notes"></a>
   <a href="https://huggingface.co/mcp-tool-shop"><img src="https://img.shields.io/badge/Hugging%20Face-mcp--tool--shop-ffcc4d?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
   <br>
-  <img src="https://img.shields.io/badge/Public%20repos-110+-1e3a5f?style=flat-square" alt="110+ public repositories">
+  <img src="https://img.shields.io/badge/Public%20repos-115+-1e3a5f?style=flat-square" alt="115+ public repositories">
   <img src="https://img.shields.io/badge/License-MIT-60a5fa?style=flat-square" alt="MIT License">
   <img src="https://img.shields.io/badge/Languages-8-1e3a5f?style=flat-square" alt="8 Languages">
 </p>

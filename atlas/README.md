@@ -1,16 +1,14 @@
 # .github: how it works
 
-Mapped at 2026-12-05 from commit 82efc6f by Atlas 1.28.0.
+Mapped at 2026-12-06 from commit bf5d2d9 by Atlas 1.28.0.
 
 ## What this is
 
 This is the organization's profile page and the community-health files its repositories inherit. 8 parts, in JavaScript (4 files), Astro (1 file), CSS (1 file), Python (1 file), TypeScript (1 file) and shell (1 file). Work enters through 4 doors; the busiest is Org Drift Guard, which reaches 3 parts. It deploys a site to GitHub Pages. Other repositories use the Delta dependency audit action.
 
-## What changed since 2026-11-11 (05835d7)
+## What changed since 2026-12-05 (82efc6f)
 
-- Docs Quality's pull request trigger now also names `.github/workflows/docs-quality.yml` and `lychee.toml`.
-- Docs Quality's push trigger now also names `.github/workflows/docs-quality.yml` and `lychee.toml`.
-- 9 files changed content, across 6 parts.
+Nothing structural changed since 2026-12-05; 4 files changed content.
 
 ## What comes in
 
