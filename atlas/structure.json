@@ -80,15 +80,15 @@
           "path": ".github/release.yml"
         },
         {
-          "hash": "f2d18d2347746e5104ef3de8260041b9e83809e6c6f8e251724b1fb4a0556dd5",
+          "hash": "2c2c8b3e0442e70b888fa321cdd416317e217e4955f3230e103b541e10877e63",
           "path": ".github/workflows/docs-quality.yml"
         },
         {
-          "hash": "22c1f9b9ed760124ea140d17c718efeaa660fb1ee85c2e89ab0899d6606d72a0",
+          "hash": "f652ed8e6b9ca9688cfa132694b3afcb5ebe2aeef56ce8b71bcd3cff4064acbd",
           "path": ".github/workflows/org-guard.yml"
         },
         {
-          "hash": "e770ddbb119d772f6772ae98a084df3cd8185b989f2cbf9e0ab632a9cda852f1",
+          "hash": "3d5bb4e5e7614d7116c95bd59ed0a74c9876ad323efe43e0abd121ed535a4de0",
           "path": ".github/workflows/pages.yml"
         }
       ],
@@ -320,7 +320,7 @@
       "externals": 0,
       "files": [
         {
-          "hash": "1ee1bce49c708a7b2fbccac92bdd09dca77ec002ffc509de86a7f685b1241df1",
+          "hash": "039c3ba0135005ddeba2b2e822924907f282dd41b35dc3ff03f7f0440fd6fc58",
           "path": "profile/README.md"
         }
       ],
@@ -1288,7 +1288,7 @@
   "edges": [],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "82efc6ff900522c07286c1b3f9833f32217d2284",
+    "commit": "bf5d2d9103eb57d70a243280148e267efac3f454",
     "tracked": 82
   },
   "landings": [

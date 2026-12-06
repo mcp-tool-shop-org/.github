@@ -12,45 +12,31 @@
     "fileCounts": {
       "added": 0,
       "assigned": 0,
-      "changed": 9,
+      "changed": 4,
       "moved": 0,
-      "parts": 6,
+      "parts": 2,
       "removed": 0,
       "unassigned": 0
     },
     "items": [
       {
-        "kind": "door",
-        "sentence": "Docs Quality's pull request trigger now also names `.github/workflows/docs-quality.yml` and `lychee.toml`.",
-        "subjects": [
-          ".github/workflows/docs-quality.yml"
-        ]
-      },
-      {
-        "kind": "door",
-        "sentence": "Docs Quality's push trigger now also names `.github/workflows/docs-quality.yml` and `lychee.toml`.",
-        "subjects": [
-          ".github/workflows/docs-quality.yml"
-        ]
-      },
-      {
         "kind": "counts",
-        "sentence": "9 files changed content, across 6 parts.",
+        "sentence": "Nothing structural changed since 2026-12-05; 4 files changed content.",
         "subjects": []
       }
     ],
     "since": {
-      "commit": "05835d73b05f0618dfb774b0c1eaa675a8b1469f",
-      "generatedAt": "2026-11-11T22:01:34.342Z"
+      "commit": "82efc6ff900522c07286c1b3f9833f32217d2284",
+      "generatedAt": "2026-12-05T22:39:06.005Z"
     },
-    "unchanged": false
+    "unchanged": true
   },
   "changesTogether": [],
   "changesTogetherNote": [
     "Window: 180 days; a pair counts from 3 shared commits, since 0 source files reach 10 revisions; the floor rises to 10 when 25 do."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "82efc6ff900522c07286c1b3f9833f32217d2284",
+  "commit": "bf5d2d9103eb57d70a243280148e267efac3f454",
   "defaultBranch": "main",
   "derived": "This is the organization's profile page and the community-health files its repositories inherit. 8 parts, in JavaScript (4 files), Astro (1 file), CSS (1 file), Python (1 file), TypeScript (1 file) and shell (1 file). Work enters through 4 doors; the busiest is Org Drift Guard, which reaches 3 parts. It deploys a site to GitHub Pages. Other repositories use the Delta dependency audit action.",
   "doors": [
@@ -212,7 +198,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-05T22:39:06.005Z",
+  "generatedAt": "2026-12-06T12:14:17.788Z",
   "limits": [
     "12 writes go to places this repository does not track, so they are not listed as generated.",
     "1 write goes to a temporary directory, not to this repository.",
