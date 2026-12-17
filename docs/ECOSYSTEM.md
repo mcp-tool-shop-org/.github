@@ -12,7 +12,7 @@ separate audience.
 | Public repositories | 116 unarchived, 5 archived |
 | Classified in this spec | 113 (excludes the `.github` configuration repo and two upstream forks) |
 | Shipped / in development / archive | 74 / 39 / 0 |
-| With a verified install command | 66 |
+| With a verified install command | 67 |
 | License | MIT for the code in all 113; `rnd-data`'s data is CC BY 4.0 and `portlight-bounty` adds a licence for its art |
 
 ---
@@ -168,7 +168,7 @@ the one field most likely to mislead, so it is verified rather than inferred: np
 `@mcptoolshop` scope or the maintainer account, PyPI ownership by the publishing author identity. Several
 repository names collide with unrelated packages published by other people — `motif`, `roll`, `shipcheck`,
 `sovereign`, `synthesis` and others — and those entries carry `install: null` even though a package of that
-name exists. Forty-seven repositories are source-only: clone and run, no install command.
+name exists. Forty-six repositories are source-only: clone and run, no install command.
 
 Six packages are published under a name that differs from their repository, which is why the field is
 explicit rather than derived from the repository name.
