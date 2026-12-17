@@ -9,11 +9,11 @@ separate audience.
 
 | | |
 |---|---|
-| Public repositories | 116 unarchived, 5 archived |
-| Classified in this spec | 113 (excludes the `.github` configuration repo and two upstream forks) |
-| Shipped / in development / archive | 74 / 39 / 0 |
-| With a verified install command | 67 |
-| License | MIT for the code in all 113; `rnd-data`'s data is CC BY 4.0 and `portlight-bounty` adds a licence for its art |
+| Public repositories | 117 unarchived, 5 archived |
+| Classified in this spec | 114 (excludes the `.github` configuration repo and two upstream forks) |
+| Shipped / in development / archive | 75 / 39 / 0 |
+| With a verified install command | 68 |
+| License | MIT for the code in all 114; `rnd-data`'s data is CC BY 4.0 and `portlight-bounty` adds a licence for its art |
 
 ---
 
@@ -59,7 +59,7 @@ public; the other seven are the taxonomy already published on the organization p
 | Area | Count | What lives here |
 |---|---|---|
 | [Research](#research) | 4 | The research bench, its data and receipts, and the instruments and studies that measure models, media and the world |
-| [MCP servers](#mcp-servers) | 9 | Servers and gateways that speak the Model Context Protocol, and the tooling that tests them |
+| [MCP servers](#mcp-servers) | 10 | Servers and gateways that speak the Model Context Protocol, and the tooling that tests them |
 | [Training and datasets](#training-and-datasets) | 22 | The local-model lifecycle: datasets, fine-tuning, training-step proof, device routing, rented GPUs, local-model apps |
 | [Image and media pipelines](#image-and-media-pipelines) | 19 | Programmatic generation and verification of images, 3D, video and audio |
 | [Agent infrastructure](#agent-infrastructure) | 17 | What a coding agent runs on: orchestration, context routing, knowledge, verification, health |
@@ -99,7 +99,7 @@ agents query it.
 #### MCP servers
 
 `mcp-arcade` · `mcp-stress-test` · `mcp-tool-registry` · `mcp-voice-soundboard` · `ollama-intern-mcp` ·
-`plain-sight` · `polyglot-mcp` · `sensor-humor` · `tool-compass`
+`plain-sight` · `polyglot-mcp` · `sensor-dramaturg` · `sensor-humor` · `tool-compass`
 
 #### Training and datasets
 
