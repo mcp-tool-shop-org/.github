@@ -27,7 +27,22 @@ const [dir = '.', baseRef = 'origin/main', ...rest] = process.argv.slice(2);
 const LEVELS = ['info', 'low', 'moderate', 'high', 'critical'];
 const level = rest.includes('--level') ? rest[rest.indexOf('--level') + 1] : 'high';
 const floor = LEVELS.indexOf(level);
-if (floor < 0) { console.error(`unknown --level ${level}`); process.exit(2); }
+if (floor < 0) { console.error('unknown --level'); process.exit(2); }
+
+// Resolve the directory before running npm. Keep the Git path relative to the checkout.
+const root = fs.realpathSync(process.cwd());
+const directory = fs.realpathSync(dir);
+const relative = path.relative(root, directory);
+if (path.isAbsolute(relative) || relative.split(path.sep)[0] === '..' || /[\r\n]/.test(relative)) {
+  console.error('Expected a directory inside the checkout');
+  process.exit(2);
+}
+const branch = baseRef.startsWith('origin/') && baseRef.slice('origin/'.length);
+if (!branch || branch.startsWith('-') ||
+    spawnSync('git', ['check-ref-format', 'refs/heads/' + branch]).status !== 0) {
+  console.error('Expected a valid origin branch');
+  process.exit(2);
+}
 
 /** Advisory ids at or above the floor for one lockfile, keyed for a stable diff. */
 function audit(lockDir) {
@@ -53,27 +68,26 @@ function audit(lockDir) {
 
 // Materialise the base branch's lockfile + manifest into a scratch dir. Only
 // those two files matter to --package-lock-only, so the checkout stays tiny.
-const rel = path.relative(process.cwd(), path.resolve(dir)).split(path.sep).join('/');
+const rel = relative.split(path.sep).join('/');
 const prefix = rel && rel !== '.' ? rel + '/' : '';
-const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'delta-audit-'));
 const show = (f) => execFileSync('git', ['show', `${baseRef}:${prefix}${f}`], { encoding: 'utf8', maxBuffer: 64e6, stdio: ['ignore', 'pipe', 'ignore'] });
 // actions/checkout defaults to depth 1 of the PR head, so the base ref is not
 // in the clone. Fetch just that ref at depth 1 rather than asking every
 // consumer to set fetch-depth: 0 -- two files are all that is needed here.
 const ensureBase = () => {
-  try { show('package.json'); return; } catch { /* fall through to fetch */ }
-  const m = /^(?:origin|[^/]+)\/(.+)$/.exec(baseRef);
-  if (!m) return;
-  spawnSync('git', ['fetch', '--depth=1', 'origin', `${m[1]}:refs/remotes/origin/${m[1]}`],
-    { stdio: 'ignore', shell: process.platform === 'win32' });
+  const ref = 'refs/remotes/origin/' + branch;
+  if (spawnSync('git', ['show-ref', '--verify', '--quiet', ref]).status === 0) return;
+  execFileSync('git', ['fetch', '--depth=1', 'origin', 'refs/heads/' + branch + ':' + ref],
+    { stdio: 'ignore' });
 };
 ensureBase();
+const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'delta-audit-'));
 let baseHas = true;
 for (const f of ['package.json', 'package-lock.json']) {
   try { fs.writeFileSync(path.join(scratch, f), show(f)); } catch { baseHas = false; }
 }
 
-const head = audit(path.resolve(dir));
+const head = audit(directory);
 const base = baseHas ? audit(scratch) : new Map();
 fs.rmSync(scratch, { recursive: true, force: true });
 
