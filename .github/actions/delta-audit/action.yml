@@ -41,5 +41,7 @@ runs:
       shell: bash
       env:
         BASE: ${{ inputs.base-ref || github.base_ref || github.event.repository.default_branch }}
+        AUDIT_DIRECTORY: ${{ inputs.working-directory }}
+        AUDIT_LEVEL: ${{ inputs.level }}
       run: |
-        node "${{ github.action_path }}/delta-audit.mjs" "${{ inputs.working-directory }}" "origin/${BASE}" --level "${{ inputs.level }}"
+        node "$GITHUB_ACTION_PATH/delta-audit.mjs" "$AUDIT_DIRECTORY" "origin/$BASE" --level "$AUDIT_LEVEL"
