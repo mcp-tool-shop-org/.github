@@ -27,6 +27,36 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Prepare a dependency-free delta audit fixture
+        run: |
+          mkdir "audit sample"
+          printf '%s\n' '{"name":"fixture","version":"1.0.0"}' > "audit sample/package.json"
+          printf '%s\n' '{"name":"fixture","lockfileVersion":3,"packages":{"":{"name":"fixture","version":"1.0.0"}}}' > "audit sample/package-lock.json"
+          git update-ref refs/remotes/origin/fixture/base HEAD
+      - name: Exercise the composite action with a spaced directory and nested branch
+        uses: ./.github/actions/delta-audit
+        with:
+          working-directory: audit sample
+          base-ref: fixture/base
+          level: moderate
+      - name: Check invalid audit inputs fail before lookup
+        run: |
+          node --input-type=module <<'NODE'
+          import { spawnSync } from 'node:child_process';
+          import assert from 'node:assert/strict';
+          for (const [dir, ref, level, reason] of [
+            ['audit sample', 'origin/fixture/base', 'unknown', /unknown --level/],
+            ['audit sample', 'origin/invalid branch', 'high', /valid origin branch/],
+            ['..', 'origin/fixture/base', 'high', /inside the checkout/],
+          ]) {
+            const result = spawnSync(process.execPath, ['.github/actions/delta-audit/delta-audit.mjs', dir, ref, '--level', level], { encoding: 'utf8' });
+            assert.equal(result.status, 2);
+            assert.match(result.stderr, reason);
+          }
+          NODE
+          rm -f "audit sample/package.json" "audit sample/package-lock.json"
+          rmdir "audit sample"
+
       - name: Atlas check
         run: npx --yes @dogfood-lab/atlas@1.28.0 check
 
